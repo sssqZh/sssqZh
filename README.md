@@ -1,8 +1,9 @@
-## Hi there 👋
-- I am a Unviersity student come from Chnia.
-- Looking for create something interesting to the Internet.
-- I'm glad to communciate any tech-knowlege with you?
-- How to reach me: 3087790480@qq.com
+## Hello! My name is ZhengShiqi.🐹
+- 👀Thanks to Github and your reading.
+- 🤡I am a Civil Engineering Management Student student came from China.
+- ✊Looking for create something interesting to the Internet.
+- 💬I'm glad to communciate any tech-knowlege with you
+- 📫How to reach me: 3087790480@qq.com
 <!--
 **sssqZh/sssqZh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
