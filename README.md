@@ -1,6 +1,6 @@
 ## Hello
 
-- 📫How to reach me: 3087790480@qq.com
+- I am currently learning machine-learning.
 <!--
 **sssqZh/sssqZh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
